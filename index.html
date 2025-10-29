@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bakso Mas Lutfi — Warung UMKM</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="hero">
+        <div class="brand">
+          <div class="logo">
+            <!-- Ganti logo ke tema bakso pedas -->
+           <img src="logo.png" alt="">
+          </div>
+          <div>
+            <h1>Bakso Mas Lutfi</h1>
+            <p class="lead">Nikmati sensasi dua pilihan kuah: <strong>Kuah Original</strong> yang gurih dan <strong>Kuah Pedas</strong> khas kami yang menggigit!</p>
+            <div class="top-stats">
+              <div class="stat">⭐ 4.8 (1.2k)</div>
+              <div class="stat">🚚 Antar: Tersedia</div>
+              <div class="stat">💸 Harga Mulai Rp10.000</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px; display:flex; gap:10px; align-items:center;">
+          <a class="btn" href="#menu">Lihat Menu</a>
+          <a class="btn" href="#lokasi" style="background:transparent; border:1px solid rgba(255,255,255,0.06);">Navigasi</a>
+        </div>
+      </div>
+
+      <aside class="card-contact">
+        <h3>Hubungi Kami</h3>
+        <div class="contact">
+          <div><strong>Bakso Mas Lutfi</strong></div>
+          <div><small>Jl. Gajah Mada No.74, Kb. Kidul, Jember Kidul, Kec. Kaliwates, Kabupaten Jember, Jawa Timur 68131</small></div>
+          <div style="margin-top:8px"><strong>WA:</strong> <a href="https://wa.me/6282333868431" style="color:var(--accent2); text-decoration:none">+62 812-3456-7890</a></div>
+          <div style="margin-top:10px"><a class="btn" href="tel:+62 823-3386-8431">Telepon</a></div>
+        </div>
+      </aside>
+    </header>
+
+    <!-- Konten Utama -->
+    <main>
+      <section>
+        <!-- Tentang Warung -->
+        <article class="about">
+          <h2>Tentang Warung Kami</h2>
+          <p>Selamat datang di <strong>Bakso Mas Lutfi</strong> — warung bakso dengan dua pilihan kuah: <strong>Kuah Original</strong> yang gurih dan <strong>Kuah Pedas</strong> khas kami yang menggigit! Kami hanya menggunakan daging sapi segar dan bumbu racikan keluarga yang penuh cita rasa.</p>
+          <ul style="color:var(--muted); margin-top:8px">
+            <li>Daging sapi pilihan, kenyal dan gurih</li>
+            <li>Dua varian kuah sesuai selera</li>
+            <li>Harga terjangkau, rasa bintang lima</li>
+          </ul>
+        </article>
+
+        <!-- Menu Makanan -->
+        <article id="menu" class="menu">
+          <h2>Menu Makanan</h2>
+          <div class="menu-grid">
+            <div class="dish">
+              <img src="keju.jpg" alt="Bakso Keju" class="thumb">
+              <div>
+                <h4>Bakso Keju</h4>
+                <p>Bakso berisi lelehan keju gurih, nikmat disajikan dengan kuah original maupun pedas.</p>
+                <div class="price">Rp18.000</div>
+              </div>
+            </div>
+
+            <div class="dish">
+              <img src="telur.jpg" alt="Bakso Telur" class="thumb">
+              <div>
+                <h4>Bakso Telur</h4>
+                <p>Bakso besar dengan telur di dalamnya, memberi sensasi kenyang dan lezat maksimal.</p>
+                <div class="price">Rp20.000</div>
+              </div>
+            </div>
+
+            <div class="dish">
+             <img src="daging.jpg" alt="Bakso Daging" class="thumb">
+              <div>
+                <h4>Bakso Daging</h4>
+                <p>Bakso klasik dari daging sapi murni, rasa gurih dan kenyal khas tradisional.</p>
+                <div class="price">Rp15.000</div>
+              </div>
+            </div>
+
+            <div class="dish">
+             <img src="mercon.jpg" alt="Bakso Mercon" class="thumb">
+              <div>
+                <h4>Bakso Mercon</h4>
+                <p>Bakso isi sambal super pedas, sensasi ledakan rasa untuk pecinta tantangan!</p>
+                <div class="price">Rp22.000</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Menu Minuman -->
+        <article id="minuman" class="menu">
+          <h2>Menu Minuman</h2>
+          <div class="menu-grid">
+            <div class="dish">
+              <img src="esteh.jpg" alt="Es Teh" class="thumb">
+              <div>
+                <h4>Es Teh</h4>
+                <p>Teh manis dingin yang menyegarkan, teman sempurna setelah bakso pedas.</p>
+                <div class="price">Rp5.000</div>
+              </div>
+            </div>
+
+            <div class="dish">
+              <img src="esjeruk.jpg" alt="Es Jeruk" class="thumb">
+              <div>
+                <h4>Es Jeruk</h4>
+                <p>Kesegaran jeruk asli yang memulihkan energi dan menyegarkan tenggorokan.</p>
+                <div class="price">Rp7.000</div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="hours">
+          <h4>Jam Buka</h4>
+          <div><strong>Setiap Hari</strong> 19:00 — 00:00</div>
+        </div>
+
+        <div class="map" id="lokasi">
+          <h2>Peta Lokasi</h2>
+          <iframe src="https://www.google.com/maps?q=Jl.%20Gajah%20Mada%20No.74%2C%20Kb.%20Kidul%2C%20Jember%20Kidul%2C%20Kec.%20Kaliwates%2C%20Kabupaten%20Jember%2C%20Jawa%20Timur%2068131&output=embed" loading="lazy"></iframe>
+          <p style="margin-top:8px; color:var(--muted); font-size:13px">Klik peta untuk membuka Google Maps dan navigasi.</p>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div>© <strong>Bakso Mas Lutfi</strong> — UMKM Lokal • Dibuat dengan ❤️</div>
+      <div style="margin-top:6px; color:var(--muted)">Alamat: Jl. Gajah Mada No.74, Kaliwates, Jember.</div>
+    </footer>
+  </div>
+</body>
+</html>
